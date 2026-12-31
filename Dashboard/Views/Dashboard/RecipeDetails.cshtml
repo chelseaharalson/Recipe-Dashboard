@@ -84,6 +84,7 @@
                     <div class="col-6">
                         @using (Html.BeginForm("DeleteRecipe", "Dashboard", FormMethod.Post, new { @id = "delete-form" }))
                         {
+                            @Html.AntiForgeryToken()
                             <input type="hidden" value="@Model.RecipeId" name="RecipeId" />
                             <button type="submit" class="btn-border draw-border float-right" id="delete-recipe-button">
                                 <i class="fa fa-trash fa-1x"></i>

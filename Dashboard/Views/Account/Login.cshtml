@@ -1,0 +1,41 @@
+﻿@model RecipeDashboard.Models.LoginViewModel
+@{
+    ViewBag.Title = "Log In";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>@ViewBag.Title</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" type="image/x-icon" href="~/Content/Images/favicon.ico" />
+    @Styles.Render("~/Content/dashboard-css")
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-12 col-sm-9 col-md-7 col-lg-5">
+                <div class="tile">
+                    <h1 class="h3 text-center mb-4">Recipe Dashboard</h1>
+                    @using (Html.BeginForm("Login", "Account", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+                        @Html.HiddenFor(m => m.ReturnUrl)
+                        @Html.ValidationSummary("", new { @class = "text-danger", role = "alert" })
+                        <div class="form-group">
+                            @Html.LabelFor(m => m.Username, new { @class = "position-static text-dark" })
+                            @Html.TextBoxFor(m => m.Username, new { @class = "form-control", autocomplete = "username", autofocus = "autofocus" })
+                        </div>
+                        <div class="form-group">
+                            @Html.LabelFor(m => m.Password, new { @class = "position-static text-dark" })
+                            @Html.PasswordFor(m => m.Password, new { @class = "form-control", autocomplete = "current-password" })
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

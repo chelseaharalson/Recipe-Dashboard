@@ -12,6 +12,7 @@ namespace Dashboard
     {
         protected void Application_Start()
         {
+            System.Web.Helpers.AntiForgeryConfig.RequireSsl = true;
             AreaRegistration.RegisterAllAreas();
             FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
             RouteConfig.RegisterRoutes(RouteTable.Routes);

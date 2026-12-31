@@ -10,6 +10,7 @@
         var favoriteCount = parseInt(favoriteCountText);
         var data = new FormData();
         data.append("RecipeId", recipeId);
+        data.append("__RequestVerificationToken", $("#logout-form input[name='__RequestVerificationToken']").val());
         if (favorite === "False") {
             data.append("Favorite", true);
         }
