@@ -21,6 +21,7 @@
     <div class="col-12 col-lg-10 col-xl-6">
         @using (@Html.BeginForm("AddRecipe", "Dashboard", FormMethod.Post, new { role = "form", @id = "recipe-form", @class = "recipe-form" }))
         {
+            @Html.AntiForgeryToken()
             <div class="margin-bottom-30">
                 <h2 class="recipe-header">Add Recipe</h2>
             </div>

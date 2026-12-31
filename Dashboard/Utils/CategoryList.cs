@@ -12,6 +12,7 @@ namespace RecipeDashboard.Utils
                 new SelectListItem() { Text="Breakfast", Value="Breakfast"},
                 new SelectListItem() { Text="Appetizers", Value="Appetizers"},
                 new SelectListItem() { Text="Snacks", Value="Snacks"},
+                new SelectListItem() { Text="Beverages", Value="Beverages"},
                 new SelectListItem() { Text="Chicken", Value="Chicken"},
                 new SelectListItem() { Text="Beef", Value="Beef"},
                 new SelectListItem() { Text="Pork", Value="Pork"},
