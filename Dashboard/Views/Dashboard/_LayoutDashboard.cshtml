@@ -38,7 +38,7 @@
                 @using (Html.BeginForm("Logout", "Account", FormMethod.Post, new { @id = "logout-form" }))
                 {
                     @Html.AntiForgeryToken()
-                    <button type="submit" class="app-menu__item btn btn-link w-100 text-left"><i class="app-menu__icon fas fa-sign-out-alt"></i><span class="app-menu__label">Log Out</span></button>
+                    <button type="submit" class="app-menu__item btn btn-link w-100 text-left font-weight-normal shadow-none rounded-0" style="border-width: 0 0 0 3px"><i class="app-menu__icon fas fa-sign-out-alt"></i><span class="app-menu__label">Log Out</span></button>
                 }
             </li>
         </ul>

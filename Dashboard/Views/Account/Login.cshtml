@@ -24,11 +24,11 @@
                         @Html.HiddenFor(m => m.ReturnUrl)
                         @Html.ValidationSummary("", new { @class = "text-danger", role = "alert" })
                         <div class="form-group">
-                            @Html.LabelFor(m => m.Username)
+                            @Html.LabelFor(m => m.Username, new { @class = "position-static text-dark" })
                             @Html.TextBoxFor(m => m.Username, new { @class = "form-control", autocomplete = "username", autofocus = "autofocus" })
                         </div>
                         <div class="form-group">
-                            @Html.LabelFor(m => m.Password)
+                            @Html.LabelFor(m => m.Password, new { @class = "position-static text-dark" })
                             @Html.PasswordFor(m => m.Password, new { @class = "form-control", autocomplete = "current-password" })
                         </div>
                         <button type="submit" class="btn btn-primary btn-block">Log In</button>
